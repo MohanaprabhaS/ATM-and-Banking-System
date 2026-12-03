@@ -1,7 +1,7 @@
 # ATM-AND-BANKING-SYSTEM
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212224040197
+# Name: Mohanaprabha S
+# Date: 20.11.26
 
 
 # AIM:
